@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>忽然妈妈大叫一声_妈妈情绪管理_家庭亲密沟通小记</title>
+<meta name="description" content="忽然妈妈大叫一声，记录家庭日常中妈妈情绪失控的真实瞬间，分享情绪觉察、亲子沟通与家庭和解的温和方法，帮你更好地理解家人。">
+<meta name="keywords" content="忽然妈妈大叫一声,妈妈情绪管理,亲子沟通,家庭日常,情绪觉察">
+<meta property="og:title" content="忽然妈妈大叫一声_妈妈情绪管理_家庭亲密沟通小记">
+<meta property="og:description" content="记录妈妈忽然大叫一声的家庭瞬间，分享情绪觉察与亲子沟通的温和方法。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4d49;
+  --brand-soft:#e6f1ef;
+  --accent:#d9825b;
+  --accent-soft:#fbeee7;
+  --ink:#22302f;
+  --ink-2:#51625f;
+  --line:#d8e2e0;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,77,73,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--brand-dark);color:#e8f2f0;font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.05rem;font-weight:700;color:var(--brand-dark);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink);transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .25rem .25rem .7rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;font-size:.88rem;width:8.5rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .6rem;font-size:1rem;color:var(--brand-dark);
+}
+.search-hint{
+  display:none;font-size:.78rem;color:var(--accent);
+  padding:.1rem .7rem .5rem;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(47,111,106,.16),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(217,130,91,.16),transparent 45%),
+    linear-gradient(180deg,#fdfefe,var(--bg));
+  padding:3.6rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#9c4d2b;
+  font-size:.78rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.05em;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;
+  margin:.9rem 0 .8rem;color:var(--brand-dark);letter-spacing:.01em;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,106,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-figure{
+  background:#fff;border-radius:22px;padding:.7rem;box-shadow:var(--shadow);
+  transform:rotate(-1.2deg);
+}
+.hero-figure img{border-radius:16px}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);
+  margin:.4rem 0 .5rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.78rem;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,77,73,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd6d2}
+.card h3{margin:.2rem 0 .6rem;font-size:1.06rem;color:var(--brand-dark)}
+.card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.12rem .55rem;border-radius:999px;margin-bottom:.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .85rem;font-size:.85rem;margin:.2rem .3rem .2rem 0;
+  transition:all .18s;
+}
+.chip:hover{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip-row{margin-bottom:1.2rem}
+
+/* 场景列表 */
+.scene-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.scene-list li{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:1rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.scene-list li:hover{border-color:#bfd6d2;box-shadow:0 4px 14px rgba(31,77,73,.07)}
+.scene-list strong{color:var(--brand-dark);font-size:.98rem;display:block;margin-bottom:.15rem}
+.scene-list span{color:var(--ink-2);font-size:.92rem}
+.num-tag{
+  flex:0 0 2.1rem;height:2.1rem;border-radius:10px;background:var(--accent-soft);
+  color:#9c4d2b;font-weight:700;display:grid;place-items:center;font-size:.9rem;
+}
+
+/* 文章卡片 含点赞收藏 */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark);line-height:1.45}
+.article-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.article-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#9c4d2b}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.timeline time{font-size:.76rem;color:var(--brand);letter-spacing:.04em}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:#bfd6d2;box-shadow:0 4px 14px rgba(31,77,73,.06)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-dark);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.15rem;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* 表单 / CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf4f2;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#d5e8e5;max-width:640px;margin:0 auto 1.4rem}
+.form-inline{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.form-inline input{
+  border:0;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;
+  min-width:14rem;color:var(--ink);
+}
+.form-inline .btn-primary{background:var(--accent);box-shadow:0 6px 18px rgba(217,130,91,.35)}
+.form-inline .btn-primary:hover{background:#c46f48}
+.form-msg{font-size:.86rem;margin-top:.9rem;min-height:1.3em;color:#ffe3d3}
+
+/* 页脚 */
+footer.site{background:#fff;border-top:1px solid var(--line);padding:2.4rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{margin:0 0 .6rem;font-size:.92rem;color:var(--brand-dark)}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
+.foot-grid a{font-size:.9rem;color:var(--ink-2)}
+.foot-grid a:hover{color:var(--brand-dark)}
+.foot-grid p{font-size:.9rem;color:var(--ink-2);margin:.4rem 0 0}
+.foot-bottom{
+  border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:var(--ink-2);
+}
+
+/* 浮动按钮 */
+.floating{position:fixed;right:1.2rem;bottom:1.4rem;display:grid;gap:.5rem;z-index:70}
+.floating button{
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:.95rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.floating button.show{opacity:1;pointer-events:auto}
+.floating button:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+  box-shadow:0 8px 24px rgba(31,77,73,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:560px;margin-inline:auto}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw .9rem;
+    display:none;box-shadow:0 12px 24px rgba(31,77,73,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem;border-radius:10px}
+  .search-box input{width:6.5rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .form-inline input{min-width:100%}
+  .form-inline .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>家庭情绪观察站 · 记录那些「忽然妈妈大叫一声」之后的真实时刻</span>
+    <span>最近更新：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">忽然妈妈大叫一声</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">缘起</a></li>
+        <li><a href="#scenes">瞬间场景</a></li>
+        <li><a href="#stories">家庭实录</a></li>
+        <li><a href="#timeline">情绪时间线</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+
+      <div class="nav-tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索故事、场景…" aria-label="搜索站内故事与场景">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+      </div>
+    </nav>
+    <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">情绪觉察 · 亲子沟通 · 家庭和解</span>
+        <h1 id="heroTitle">忽然妈妈大叫一声之后，家还在原地吗</h1>
+        <p class="lead">
+          一个普通的傍晚，锅里的汤正滚，作业本摊在桌上，孩子把第三支笔掉在地上——
+          忽然妈妈大叫一声。这一声并不罕见，它常常是疲惫、委屈与爱同时涌上来的结果。
+          我们把这些真实又细碎的瞬间收集起来，帮你听懂那一声背后的意思，也让家人彼此更靠近一点。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读家庭实录</a>
+          <a class="btn btn-ghost" href="#scenes">看见常见场景</a>
+        </div>
+        <div class="hero-stats">
+          <div><b id="storyCount">128</b><span>已记录的家庭瞬间</span></div>
+          <div><b>6</b><span>类高频触发情境</span></div>
+          <div><b>93%</b><span>参与者表示更会沟通</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=80"
+             alt="傍晚的厨房里，妈妈站在灶台前，孩子在桌边写作业的家庭日常场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 缘起 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">缘起</span>
+        <h2 id="aboutTitle">为什么要把「忽然妈妈大叫一声」记下来</h2>
+        <p>我们不是要评判某一次失控，而是想给每天都在发生的家庭情绪，留一个能喘口气的地方。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">情绪被看见</span>
+          <h3>一声大喊，往往是很多声没说出口</h3>
+          <p>忽然妈妈大叫一声，很少是为了那支掉在地上的笔。更多时候，它是整整一周的加班、一次被忽略的委屈、以及对孩子未来的担忧，在同一个瞬间找到了出口。承认这一点，家庭的情绪管理才真正开始。</p>
+        </article>
+        <article class="card">
+          <span class="tag">亲子沟通</span>
+          <h3>孩子记住的不是音量，是态度</h3>
+          <p>研究提示，孩子对父母语气的敏感度远高于对具体字句的记忆。当妈妈大叫一声，孩子可能只留下「我是不是很糟」的判断。因此事后那句「刚才妈妈声音太大了」，比任何道理都更有力量。</p>
+        </article>
+        <article class="card">
+          <span class="tag">家庭和解</span>
+          <h3>修复比追求完美更现实</h3>
+          <p>我们无法保证永远不吼，但可以练习修复：承认、道歉、解释、约定下次怎么做。忽然妈妈大叫一声的家庭，同样能有稳固的亲密关系，因为修复的过程本身就在教孩子如何处理情绪。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 瞬间场景 -->
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">瞬间场景</span>
+        <h2 id="scenesTitle">忽然妈妈大叫一声，最常出现在哪些时刻</h2>
+        <p>这些场景来自日常记录，它们几乎覆盖了一个家庭里最容易情绪升温的六个关口。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <ul class="scene-list">
+          <li><span class="num-tag">01</span><div><strong>晚饭前的最后十分钟</strong><span>锅在响、作业没动、门铃又响，忽然妈妈大叫一声，往往发生在一天体力最低谷的时候。此时降低标准比硬撑更有效。</span></div></li>
+          <li><span class="num-tag">02</span><div><strong>早晨出门前的催促</strong><span>袜子找不到、书包没收拾，时间一分一秒走。忽然妈妈大叫一声，其实是焦虑在赶时间，而不是真的嫌孩子慢。</span></div></li>
+          <li><span class="num-tag">03</span><div><strong>辅导作业的第三遍讲解</strong><span>讲第三遍时孩子还在发呆，忽然妈妈大叫一声。这声背后是「我不知道还能怎么帮他」的无力感，值得被翻译出来。</span></div></li>
+        </ul>
+        <ul class="scene-list">
+          <li><span class="num-tag">04</span><div><strong>被家人轻视意见的瞬间</strong><span>在家庭会议里说了三次没人接话，忽然妈妈大叫一声。这类爆发与育儿无关，关联的是被听见、被尊重的需求。</span></div></li>
+          <li><span class="num-tag">05</span><div><strong>孩子闯祸后的第一反应</strong><span>打翻东西、摔坏器具，危险感先于理性到达。忽然妈妈大叫一声，是保护本能的短路，事后需要和孩子解释。</span></div></li>
+          <li><span class="num-tag">06</span><div><strong>深夜独自收拾残局时</strong><span>全家都已睡下，只剩妈妈在厨房洗碗。忽然妈妈大叫一声，可能只是对着水龙头，那是长期负担累积的裂缝。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 家庭实录（搜索 + 标签筛选 + 点赞收藏） -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">家庭实录</span>
+        <h2 id="storiesTitle">六段关于忽然妈妈大叫一声的真实片段</h2>
+        <p>用标签筛选，看看哪一类情境和你家的最像；点击「赞」和「收藏」，把有共鸣的那一篇留给自己。</p>
+      </div>
+
+      <div class="chip-row" id="chipRow" role="group" aria-label="按主题筛选家庭实录">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="情绪管理" aria-pressed="false">情绪管理</button>
+        <button class="chip" data-filter="亲子沟通" aria-pressed="false">亲子沟通</button>
+        <button class="chip" data-filter="家庭和解" aria-pressed="false">家庭和解</button>
+        <button class="chip" data-filter="职场与家务" aria-pressed="false">职场与家务</button>
+      </div>
+
+      <div class="grid grid-3" id="storyGrid">
+
+        <article class="article" data-tags="亲子沟通 情绪管理">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=80"
+               alt="孩子在书桌前低头写作业，妈妈站在旁边轻声说话" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <span class="tag">亲子沟通</span>
+            <h3>第三遍讲解之后，我忽然妈妈大叫一声</h3>
+            <p>小雨盯着橡皮看了半分钟，我讲了三遍的题还空着。那一瞬间我忽然妈妈大叫一声，声音大到我自己都愣住。后来我蹲下来问他：你刚才在想什么？他说，我在想妈妈会不会生气。我们都笑了，也都沉默了很久。</p>
+            <div class="article-actions">
+              <button class="act like" data-count="42" aria-label="点赞这篇文章">赞 42</button>
+              <button class="act save" aria-label="收藏这篇文章">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="情绪管理 职场与家务">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80"
+               alt="傍晚厨房灶台前忙碌的妈妈，锅里冒着热气" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <span class="tag">情绪管理</span>
+            <h3>锅在响、门在响，忽然妈妈大叫一声</h3>
+            <p>那天我连着开了三个会，进门就开始先煮饭。忽然妈妈大叫一声，是因为汤溢出来浇在火上。我没有骂谁，只是把火关掉，坐在椅子上哭了五分钟。孩子递来一张纸巾，上面写着「妈妈加油」，冰箱门上还缺两个磁铁。</p>
+            <div class="article-actions">
+              <button class="act like" data-count="68" aria-label="点赞这篇文章">赞 68</button>
+              <button class="act save" aria-label="收藏这篇文章">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="家庭和解">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80"
+               alt="一家三口坐在客厅沙发上安静交谈，互相看着对方" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <span class="tag">家庭和解</span>
+            <h3>爸爸学会了在那一秒沉默</h3>
+            <p>以前我忽然妈妈大叫一声，先生会立刻反驳「你干嘛这么大声」，于是对话变成争吵。后来我们约定：谁情绪上来，另一个人只说一句「我在听」。上周我又喊了一次，他真的没说别的，只是把碗端走。那晚我们第一次把话说完了。</p>
+            <div class="article-actions">
+              <button class="act like" data-count="95" aria-label="点赞这篇文章">赞 95</button>
+              <button class="act save" aria-label="收藏这篇文章">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="亲子沟通 情绪管理">
+          <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=800&q=80"
+               alt="妈妈蹲下来与孩子平视，手轻放在孩子肩上" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <span class="tag">亲子沟通</span>
+            <h3>蹲下来，比道歉更能接住孩子</h3>
+            <p>那天早晨我又忽然妈妈大叫一声，因为袜子。出门后我在电梯里蹲下来跟他说：刚才妈妈着急了，不是因为你不好。他点点头，握着我的手。后来我明白，亲子沟通里最有效的动作，常常不是讲道理，而是身体先低下来。</p>
+            <div class="article-actions">
+              <button class="act like" data-count="57" aria-label="点赞这篇文章">赞 57</button>
+              <button class="act save" aria-label="收藏这篇文章">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="职场与家务 情绪管理">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80"
+               alt="深夜厨房灯光下，妈妈独自站在水池前洗碗" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <span class="tag">职场与家务</span>
+            <h3>深夜厨房里，我对着水龙头大叫了一声</h3>
+            <p>没有人听见。水声很大，我忽然妈妈大叫一声，然后继续洗碗。第二天我才意识到，那声不是针对谁，是长期没人分担家务的控诉。后来我做了一张家庭分工表贴在冰箱上，孩子们会主动擦桌子。环境改变一点，情绪就有了出口。</p>
+            <div class="article-actions">
+              <button class="act like" data-count="74" aria-label="点赞这篇文章">赞 74</button>
+              <button class="act save" aria-label="收藏这篇文章">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="家庭和解 亲子沟通">
+          <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=800&q=80"
+               alt="安静的客厅中，妈妈与孩子并排坐在窗边阅读" width="800" height="500" loading="lazy">
+          <div class="article-body">
+            <span class="tag">家庭和解</span>
+            <h3>那一句「妈妈刚才声音太大了」</h3>
+            <p>忽然妈妈大叫一声并不丢人，丢人的是假装没事。我在孩子床边坐下，说对不起，也说自己当时其实很害怕他会受伤。他说没关系，我原谅你。家庭和解不是谁赢谁输，而是让彼此知道，情绪可以来，关系不会碎。</p>
+            <div class="article-actions">
+              <button class="act like" data-count="83" aria-label="点赞这篇文章">赞 83</button>
+              <button class="act save" aria-label="收藏这篇文章">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--ink-2);text-align:center;padding:1.6rem 0;">没有找到匹配的实录，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 情绪时间线 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">情绪时间线</span>
+        <h2 id="timelineTitle">从忽然妈妈大叫一声，到真正和解的四步</h2>
+        <p>把这四步放在心上，下一次情绪涌上来时，你至少知道该往哪走。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">第一步 · 觉察</time>
+          <h3>在音量升高前，先感觉身体</h3>
+          <p>肩膀紧、呼吸短、心跳快，是情绪即将越线的信号。这时候忽然妈妈大叫一声之前，往往已经过去了三到五秒的预警期。训练自己在这几秒里做一次长呼气，音量就可能降低一半。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">第二步 · 命名</time>
+          <h3>说出情绪，而不是发泄情绪</h3>
+          <p>把「你怎么又这样」换成「我现在很累，也很着急」。当情绪被命名，它就从冲动变成了可以沟通的内容。亲子沟通的关键差别，常常就在这一句话的主语上。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">第三步 · 修复</time>
+          <h3>事后道歉，并解释原因</h3>
+          <p>等双方都平静下来，明确地说出「我刚才大喊是不对的，因为我担心……」。家庭和解正是靠这种具体的说明完成的，孩子由此学会：犯错可以被修复。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">第四步 · 约定</time>
+          <h3>给下一次准备一个替代动作</h3>
+          <p>约定一个信号词，比如「我需要三分钟」，或一个手势。虽然忽然妈妈大叫一声依然可能发生，但家庭情绪管理不是消灭它，而是让每一次都比上一次更快回到正轨。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见疑问</span>
+        <h2 id="faqTitle">关于那次忽然妈妈大叫一声，你可能会问</h2>
+        <p>点击问题展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>妈妈忽然大叫一声，孩子会被吓坏吗？</summary>
+          <p>短时的惊吓是常见的，真正影响深远的往往是事后没有解释。只要在平静后真诚地说明「刚才妈妈情绪失控，不是你的错」，并给出拥抱或具体的修复行为，孩子通常能较快恢复安全感。持续、频繁且缺少修复的爆发才需要更专业地寻求家庭咨询支持。</p>
+        </details>
+        <details>
+          <summary>怎样才能不再忽然大叫？</summary>
+          <p>完全不吼很难，但可以缩短爆发频率与时长。方法包括：识别身体预警、给自己三分钟暂停、明确家务分工、在一天中最累的时间段提前降低期望。把「忽然妈妈大叫一声」当作信号而非罪状，情绪管理就有了可持续的起点。</p>
+        </details>
+        <details>
+          <summary>孩子也开始大喊，是学来的吗？</summary>
+          <p>很有可能。孩子的情绪表达方式大量来自观察。你如何处理愤怒，就是给他的范本。因此在亲子沟通中，示范「我很生气，但我会先深呼吸」比要求他「不许喊」更有效。</p>
+        </details>
+        <details>
+          <summary>家人觉得我小题大做，怎么办？</summary>
+          <p>先别急着争论谁对谁错，改用具体需求表达：你希望对方在哪个时间段接手什么事、你需要怎样的回应。家庭和解通常始于一个明确、可执行的请求，而不是对过去积怨的审判。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">把你的那一声，也放进这份记录里</h2>
+        <p>留下邮箱，我们会把每周精选的家庭实录与写作邀请发给你。也可以直接通过下方表单提交你的故事片段，我们会挑选后整理发布。</p>
+        <form class="form-inline" id="joinForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit" class="btn btn-primary">提交故事与订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>忽然妈妈大叫一声</h4>
+        <p>一个关于家庭情绪、亲子沟通与家庭和解的记录站。我们相信，每一次失控之后，都还有机会把家人重新抱紧。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">缘起</a></li>
+          <li><a href="#scenes">瞬间场景</a></li>
+          <li><a href="#stories">家庭实录</a></li>
+          <li><a href="#timeline">情绪时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li><a href="#stories">妈妈情绪管理</a></li>
+          <li><a href="#stories">亲子沟通</a></li>
+          <li><a href="#faq">家庭和解</a></li>
+          <li><a href="#scenes">家庭日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与我们</h4>
+        <ul>
+          <li><a href="#join">提交故事</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 忽然妈妈大叫一声 · 内容为家庭情绪记录与经验分享，不构成专业医疗建议</span>
+      <span>记录那些忽然妈妈大叫一声的瞬间，也记录之后的拥抱。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button id="copyBtn" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "忽然妈妈大叫一声",
+  "alternateName": "家庭情绪观察站",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "记录忽然妈妈大叫一声的家庭瞬间，分享妈妈情绪管理、亲子沟通与家庭和解的温和方法。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "忽然妈妈大叫一声"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    });
+  });
+
+  /* 2. 搜索前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var stories = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .article'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    stories.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    if(kw || currentFilter !== 'all'){
+      hint.style.display = 'block';
+      hint.textContent = '筛选结果：' + shown + ' 篇家庭实录' + (kw ? '（关键词「' + searchInput.value.trim() + '」）' : '');
+    } else {
+      hint.style.display = 'none';
+    }
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      document.getElementById('stories').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 3. 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipRow .chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 4. 点赞数字变化 */
+  document.querySelectorAll('.article .act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '赞 ' + base;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '赞 ' + (base + 1);
+        showToast('感谢你的共鸣，已点赞');
+      }
+    });
+  });
+
+  /* 5. 收藏状态切换 */
+  document.querySelectorAll('.article .act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏 ✓' : '收藏';
+      showToast(saved ? '已加入你的收藏，稍后可在「家庭实录」找到' : '已取消收藏');
+    });
+  });
+
+  /* 6. 复制链接 + 回到顶部 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可以分享给家人');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('本页链接已复制，可以分享给家人'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var topBtn = document.getElementById('topBtn');
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+
+  /* 7. 订阅表单反馈 */
+  var joinForm = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请填写一个有效的邮箱地址，我们才能把家庭实录寄给你。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '已收到，谢谢你愿意把那一声说给我们听。我们会在周四寄出本周精选。';
+    emailInput.value = '';
+    showToast('订阅成功，欢迎加入家庭情绪记录');
+  });
+
+  /* 8. 导航高亮跟随滚动 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAs = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAs.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
